@@ -1,0 +1,218 @@
+/
+├── index.html          # Home
+├── about.html
+├── projects.html
+├── labs.html
+├── notes.html
+├── resume.html
+├── contact.html
+│
+├── projects/
+│   ├── student-id-system.html
+│   └── ...
+│
+├── labs/
+│   ├── windows-server-ad.html
+│   ├── dhcp-configuration.html
+│   ├── nginx-installation.html
+│   └── ...
+│
+├── notes/
+│   ├── what-is-dhcp.html
+│   ├── dns-explained.html
+│   └── ...
+│
+├── images/
+│
+└── assets/
+
+
+Home
+
+The homepage should answer three questions in less than 10 seconds:
+
+Who are you?
+What are you learning?
+Where can I see your work?
+
+---------------------------------------
+Nico Trilles
+
+BS Information Technology Student
+
+Learning by building and documenting
+real-world IT projects.
+
+Current Focus
+-------------
+• HTML
+• Linux
+• Windows Server
+• Networking
+• Git
+
+Recent Project
+--------------
+Student ID Request System
+
+Recent Lab
+----------
+Windows Server 2025 Domain Controller
+
+Recent Note
+-----------
+How DHCP Assigns IP Addresses
+
+Navigation
+----------
+About
+Projects
+Labs
+Notes
+Resume
+Contact
+---------------------------------------
+
+About
+
+Not a life story.
+
+Instead:
+Who I Am
+
+I'm a BS Information Technology student interested in
+IT Support, Networking, Linux, and Cybersecurity.
+
+This website documents my projects,
+labs, and technical notes as I continue learning.
+
+Projects
+
+Projects are things you built.
+
+Example:
+Student ID Request System
+
+Description
+
+Technologies
+
+Screenshots
+
+Lessons Learned
+
+Source Code
+
+#Every project should follow the same structure so visitors know where to find information.
+
+Labs
+
+This is where you'll really stand out.
+
+Instead of just saying "I know Windows Server," you'll show what you actually did.
+
+For example:
+Windows Server 2025
+
+Objective
+
+Requirements
+
+Network Diagram
+
+Configuration
+
+Testing
+
+Problems Encountered
+
+Solutions
+
+Screenshots
+
+What I Learned
+
+#demonstrates your troubleshooting and documentation skills.
+
+Notes
+
+This section is your personal knowledge base.
+
+Examples: 
+What is DNS?
+
+How DHCP Works
+
+OSI Model
+
+TCP vs UDP
+
+IPv4 Subnetting
+
+Linux File Permissions
+
+Nginx Basics
+
+#Write these explanations in your own words. That helps reinforce your understanding.
+
+Resume
+
+Keep this page simple:
+
+Download Resume (PDF)
+Education
+Skills
+Certifications
+Experience
+
+You can also link to your GitHub profile here.
+
+Contact
+
+Just the essentials:
+
+Email
+GitHub
+LinkedIn (when you create one)
+
+Avoid publishing unnecessary personal information like your home address or phone number.
+
+Design Principles
+
+For the first version, let's keep it intentionally minimal.
+
+HTML only
+No CSS yet
+No JavaScript
+Semantic HTML
+Accessible structure
+Easy to read
+
+If someone disables CSS, the website should still make perfect sense.
+
+Development Roadmap
+
+We'll build the site in small, manageable steps:
+
+Foundation
+Create the folder structure
+Build index.html
+Add navigation to all pages
+Core Pages
+about.html
+projects.html
+labs.html
+notes.html
+resume.html
+contact.html
+Content
+Add your Student ID Request System
+Document your Windows Server lab
+Document your Ubuntu/Nginx setup
+Add networking notes
+Enhancements
+Introduce CSS for styling
+Add responsive design
+Add JavaScript only where it improves usability
+
+By the end of this first phase, you'll have a fully navigable website built with nothing but HTML—a solid foundation before adding any styling or interactivity.
