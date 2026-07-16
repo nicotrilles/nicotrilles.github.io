@@ -3,67 +3,76 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Nico Trilles | Home</title>
+<title>Nico Trilles — Home</title>
+<meta name="description" content="Nico Trilles — BS Information Technology student, learning by building and documenting real-world IT projects.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Geist:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header>
-  <h1>Nico Trilles</h1>
-  <p>BS Information Technology Student</p>
-  <nav aria-label="Main navigation">
-    <ul>
-      <li><a href="index.html">Home</a></li>
-      <li><a href="about.html">About</a></li>
-      <li><a href="projects.html">Projects</a></li>
-      <li><a href="labs.html">Labs</a></li>
-      <li><a href="notes.html">Notes</a></li>
-      <li><a href="resume.html">Resume</a></li>
-      <li><a href="contact.html">Contact</a></li>
-    </ul>
-  </nav>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="index.html">Nico Trilles</a>
+    <nav class="site-nav">
+      <a href="index.html" class="active">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="labs.html">Labs</a>
+      <a href="notes.html">Notes</a>
+      <a href="resume.html">Resume</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
 </header>
 
 <main>
+  <div class="wrap">
 
-  <section aria-labelledby="intro-heading">
-    <h2 id="intro-heading">Learning by Building</h2>
-    <p>Learning by building and documenting real-world IT projects.</p>
-  </section>
+    <section class="hero">
+      <p class="eyebrow">BS Information Technology Student</p>
+      <h1>Learning by Building</h1>
+      <p class="lede">Learning by building and documenting real-world IT projects.</p>
+    </section>
 
-  <section aria-labelledby="focus-heading">
-    <h2 id="focus-heading">Current Focus</h2>
-    <ul>
-      <li>Cybersecurity Fundamentals</li>
-      <li>Linux Fundamentals</li>
-      <li>Back-end Development</li>
-      <li>Networking</li>
-      <li>Git</li>
-    </ul>
-  </section>
+    <section class="block">
+      <p class="section-label">Current Focus</p>
+      <ul class="focus-list">
+        <li><a href="projects.html">Cybersecurity Fundamentals</a></li>
+        <li><a href="labs.html">Linux Fundamentals</a></li>
+        <li><a href="projects.html">Back-end Development</a></li>
+        <li><a href="labs.html">Networking</a></li>
+        <li><a href="notes.html">Git</a></li>
+      </ul>
+    </section>
 
-  <section aria-labelledby="highlights-heading">
-    <h2 id="highlights-heading">Highlights</h2>
+    <section class="block">
+      <p class="section-label">Highlights</p>
+      <div class="highlights-grid">
+        <div class="highlight-card">
+          <p class="section-label">Recent Project</p>
+          <a href="projects.html">Student ID Request System</a>
+        </div>
+        <div class="highlight-card">
+          <p class="section-label">Recent Lab</p>
+          <a href="labs.html">Windows Server 2025 Domain Controller</a>
+        </div>
+        <div class="highlight-card">
+          <p class="section-label">Recent Note</p>
+          <a href="notes.html">How DHCP Assigns IP Addresses</a>
+        </div>
+      </div>
+    </section>
 
-    <article>
-      <h3>Recent Project</h3>
-      <p><a href="projects/student-id-system.html">Student ID Request System</a></p>
-    </article>
-
-    <article>
-      <h3>Recent Lab</h3>
-      <p><a href="labs/windows-server-ad.html">Windows Server 2025 Domain Controller</a></p>
-    </article>
-
-    <article>
-      <h3>Recent Note</h3>
-      <p><a href="notes/what-is-dhcp.html">How DHCP Assigns IP Addresses</a></p>
-    </article>
-  </section>
-
+  </div>
 </main>
 
-<footer>
-  <p>&copy; 2026 Nico Trilles</p>
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© 2026 Nico Trilles</span>
+    <span>Built with HTML &amp; CSS</span>
+  </div>
 </footer>
 
 </body>

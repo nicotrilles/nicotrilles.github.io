@@ -3,39 +3,51 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>About | Nico Trilles</title>
+<title>Nico Trilles — About</title>
+<meta name="description" content="Who I am — Nico Trilles, BS Information Technology student.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Geist:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header>
-  <h1>Nico Trilles</h1>
-  <nav aria-label="Main navigation">
-    <ul>
-      <li><a href="index.html">Home</a></li>
-      <li><a href="about.html">About</a></li>
-      <li><a href="projects.html">Projects</a></li>
-      <li><a href="labs.html">Labs</a></li>
-      <li><a href="notes.html">Notes</a></li>
-      <li><a href="resume.html">Resume</a></li>
-      <li><a href="contact.html">Contact</a></li>
-    </ul>
-  </nav>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="index.html">Nico Trilles</a>
+    <nav class="site-nav">
+      <a href="index.html">Home</a>
+      <a href="about.html" class="active">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="labs.html">Labs</a>
+      <a href="notes.html">Notes</a>
+      <a href="resume.html">Resume</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
 </header>
 
 <main>
-  <h2>Who I Am</h2>
-  <p>
-    I'm a BS Information Technology student interested in IT Support,
-    Networking, Linux, and Cybersecurity.
-  </p>
-  <p>
-    This website documents my projects, labs, and technical notes as I
-    continue learning.
-  </p>
+  <div class="wrap">
+
+    <section class="page-header">
+      <p class="eyebrow">About</p>
+      <h1>Who I Am</h1>
+    </section>
+
+    <section class="block prose">
+      <p>I'm Nico Trilles, a BS Information Technology student who learns best by taking things apart and rebuilding them properly. Most of what I know about servers, networks, and code didn't come from a textbook chapter — it came from breaking a Windows Server lab at 1 a.m. and figuring out why DHCP wasn't handing out leases. I'd rather spend an afternoon debugging a misconfigured DNS zone than read about it in theory, and I write everything down along the way so the next fix is faster than the last.</p>
+      <p>Right now I'm splitting my attention between back-end development, networking fundamentals, and the early stages of cybersecurity — three areas that keep bumping into each other in practice. I built the Student ID Request System to get real experience shipping something end to end, and I keep a running set of labs and notes so my progress stays visible, even the parts that didn't work on the first try. Long term, I want to work somewhere that treats infrastructure and security as one problem, not two.</p>
+    </section>
+
+  </div>
 </main>
 
-<footer>
-  <p>&copy; 2026 Nico Trilles</p>
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© 2026 Nico Trilles</span>
+    <span>Built with HTML &amp; CSS</span>
+  </div>
 </footer>
 
 </body>

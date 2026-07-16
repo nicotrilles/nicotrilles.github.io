@@ -3,66 +3,116 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Resume | Nico Trilles</title>
+<title>Nico Trilles — Resume</title>
+<meta name="description" content="Resume — education, skills, certifications, and experience.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Geist:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header>
-  <h1>Nico Trilles</h1>
-  <nav aria-label="Main navigation">
-    <ul>
-      <li><a href="index.html">Home</a></li>
-      <li><a href="about.html">About</a></li>
-      <li><a href="projects.html">Projects</a></li>
-      <li><a href="labs.html">Labs</a></li>
-      <li><a href="notes.html">Notes</a></li>
-      <li><a href="resume.html">Resume</a></li>
-      <li><a href="contact.html">Contact</a></li>
-    </ul>
-  </nav>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="index.html">Nico Trilles</a>
+    <nav class="site-nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="labs.html">Labs</a>
+      <a href="notes.html">Notes</a>
+      <a href="resume.html" class="active">Resume</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
 </header>
 
 <main>
-  <h2>Resume</h2>
+  <div class="wrap">
 
-  <p><a href="assets/img/">Download Resume (PDF)</a></p>
+    <section class="page-header">
+      <p class="eyebrow">Resume</p>
+      <div class="resume-toolbar">
+        <h1 style="margin-bottom:0;">Resume</h1>
+        <a class="btn" href="#" download>Download PDF</a>
+      </div>
+    </section>
 
-  <section aria-labelledby="education-heading">
-    <h3 id="education-heading">Education</h3>
-    <p>BS Information Technology &mdash; in progress</p>
-  </section>
+    <section class="block">
+      <div class="resume-grid">
 
-  <section aria-labelledby="skills-heading">
-    <h3 id="skills-heading">Skills</h3>
-    <ul>
-      <li>Back-end Development</li>
-      <li>Linux</li>
-      <li>Windows Server</li>
-      <li>Networking</li>
-      <li>Git</li>
-    </ul>
-  </section>
+        <div class="resume-row">
+          <span class="label">Education</span>
+          <div>
+            <div class="resume-entry">
+              <div class="entry-title">BS Information Technology</div>
+              <div class="entry-sub">Some University — 2023 – Present</div>
+              <p>Coursework spans networking, systems administration, database management, and web development.</p>
+            </div>
+          </div>
+        </div>
 
-  <section aria-labelledby="certifications-heading">
-    <h3 id="certifications-heading">Certifications</h3>
-    <p>None yet.</p>
-  </section>
+        <div class="resume-row">
+          <span class="label">Skills</span>
+          <div class="skills-grid">
+            <span class="tag">Linux</span>
+            <span class="tag">Windows Server</span>
+            <span class="tag">Networking</span>
+            <span class="tag">DHCP / DNS</span>
+            <span class="tag">Active Directory</span>
+            <span class="tag">Nginx</span>
+            <span class="tag">PHP</span>
+            <span class="tag">MySQL</span>
+            <span class="tag">Git</span>
+            <span class="tag">JavaScript</span>
+          </div>
+        </div>
 
-  <section aria-labelledby="experience-heading">
-    <h3 id="experience-heading">Experience</h3>
-    <p>None yet.</p>
-  </section>
+        <div class="resume-row">
+          <span class="label">Certifications</span>
+          <div>
+            <div class="resume-entry">
+              <div class="entry-title">CompTIA Network+ (In Progress)</div>
+              <div class="entry-sub">Expected 2026</div>
+            </div>
+            <div class="resume-entry">
+              <div class="entry-title">Cisco Introduction to Cybersecurity</div>
+              <div class="entry-sub">Cisco Networking Academy — 2025</div>
+            </div>
+          </div>
+        </div>
 
-  <section aria-labelledby="github-heading">
-    <h3 id="github-heading">GitHub</h3>
-    <p><a href="https://github.com/nicotrilles">View my GitHub profile</a></p>
-  </section>
+        <div class="resume-row">
+          <span class="label">Experience</span>
+          <div>
+            <div class="resume-entry">
+              <div class="entry-title">IT Support Intern — Campus Help Desk</div>
+              <div class="entry-sub">2025 – Present</div>
+              <p>Troubleshoot hardware, software, and network connectivity issues for students and staff; maintain the asset inventory.</p>
+            </div>
+          </div>
+        </div>
 
+        <div class="resume-row">
+          <span class="label">GitHub</span>
+          <div>
+            <a class="entry-title" style="color: var(--accent); display:inline-block;" href="https://github.com" target="_blank" rel="noopener">github.com/nicotrilles</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </div>
 </main>
 
-<footer>
-  <p>&copy; 2026 Nico Trilles</p>
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© 2026 Nico Trilles</span>
+    <span>Built with HTML &amp; CSS</span>
+  </div>
 </footer>
 
 </body>
 </html>
+

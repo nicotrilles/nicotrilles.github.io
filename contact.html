@@ -3,36 +3,68 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Contact | Nico Trilles</title>
+<title>Nico Trilles — Contact</title>
+<meta name="description" content="Get in touch with Nico Trilles.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Geist:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header>
-  <h1>Nico Trilles</h1>
-  <nav aria-label="Main navigation">
-    <ul>
-      <li><a href="index.html">Home</a></li>
-      <li><a href="about.html">About</a></li>
-      <li><a href="projects.html">Projects</a></li>
-      <li><a href="labs.html">Labs</a></li>
-      <li><a href="notes.html">Notes</a></li>
-      <li><a href="resume.html">Resume</a></li>
-      <li><a href="contact.html">Contact</a></li>
-    </ul>
-  </nav>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="index.html">Nico Trilles</a>
+    <nav class="site-nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="labs.html">Labs</a>
+      <a href="notes.html">Notes</a>
+      <a href="resume.html">Resume</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+  </div>
 </header>
 
 <main>
-  <h2>Contact</h2>
-  <ul>
-    <li>Email: <a href="mailto:nico.trilles@example.com">nico.trilles@example.com</a></li>
-    <li>GitHub: <a href="https://github.com/nicotrilles">github.com/nicotrilles</a></li>
-    <li>LinkedIn: coming soon</li>
-  </ul>
+  <div class="wrap">
+
+    <section class="page-header">
+      <p class="eyebrow">Contact</p>
+      <h1>Get in Touch</h1>
+      <p class="lede">Happy to talk about projects, internships, or anything IT.</p>
+    </section>
+
+    <section class="block">
+      <div class="contact-list">
+
+        <div class="contact-row">
+          <span class="label">Email</span>
+          <a class="value" href="mailto:nico.trilles@example.com">nico.trilles@example.com</a>
+        </div>
+
+        <div class="contact-row">
+          <span class="label">GitHub</span>
+          <a class="value" href="https://github.com" target="_blank" rel="noopener">github.com/nicotrilles</a>
+        </div>
+
+        <div class="contact-row">
+          <span class="label">LinkedIn</span>
+          <a class="value" href="https://linkedin.com" target="_blank" rel="noopener">linkedin.com/in/nicotrilles</a>
+        </div>
+
+      </div>
+    </section>
+
+  </div>
 </main>
 
-<footer>
-  <p>&copy; 2026 Nico Trilles</p>
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© 2026 Nico Trilles</span>
+    <span>Built with HTML &amp; CSS</span>
+  </div>
 </footer>
 
 </body>
