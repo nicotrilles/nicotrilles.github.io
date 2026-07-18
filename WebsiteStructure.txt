@@ -16,11 +16,7 @@
 │   ├── dhcp-configuration.html
 │   ├── nginx-installation.html
 │   └── ...
-│
-├── notes/
-│   ├── what-is-dhcp.html
-│   ├── dns-explained.html
-│   └── ...
+│   
 │
 ├── images/
 │
