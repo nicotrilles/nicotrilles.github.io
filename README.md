@@ -1,0 +1,1 @@
+This is my personal website, currently developing, changing github pages to CloudFare, still learning most of it.
