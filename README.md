@@ -8,6 +8,8 @@ A personal portfolio website built with plain HTML, CSS, and JavaScript. It pres
 - **CSS3** — Layout, styling, and responsive design
 - **JavaScript** — Mobile navigation and interactive behavior
 - **Web3Forms** — Contact form submission and email delivery
+- **Cloudflare Pages** — Website hosting and deployment
+- **GitHub** — Source code management and deployment integration
 
 ## Project Structure
 
@@ -54,13 +56,37 @@ The Web3Forms access key is configured in the contact form's HTML. It is intende
 
 ## Hosting and Deployment
 
-**Current status: Not yet deployed to Cloudflare Pages.**
+**Hosting platform:** Cloudflare Pages
 
-Cloudflare Pages is the intended hosting platform. Deployment configuration and live-site testing are still pending.
+**Deployment status:** Successfully deployed
+
+**Live website:** https://nicotrilles-github-io.pages.dev/portfolio/
+
+### Deployment Configuration
+
+| Setting | Value |
+|---|---|
+| Repository | `nicotrilles/nicotrilles.github.io` |
+| Production branch | `main` |
+| Framework preset | None |
+| Build command | None |
+| Build output directory | `.` |
+| Hosting platform | Cloudflare Pages |
+
+The repository is connected to Cloudflare Pages for Git-based deployments.
+
+### Deployment Verification
+
+The deployed website was opened and checked in a browser.
+
+- Portfolio homepage loads successfully.
+- Website assets and styling display correctly.
+- Navigation and portfolio pages were checked.
 
 ## Development Notes
 
 - The project uses plain HTML, CSS, and JavaScript.
 - No frontend framework or custom backend is currently required.
-- The contact form should be tested after deployment to confirm successful message delivery.
+- Web3Forms handles contact form submissions.
 - Keep the repository structure intact when updating or adding pages and stylesheets.
+- Future changes pushed to the connected production branch can trigger a new deployment.
