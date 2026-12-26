@@ -1,78 +1,83 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Nico Trilles — Home</title>
-<meta name="description" content="Nico Trilles — BS Information Technology student, learning by building and documenting real-world IT projects.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Geist:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nico Trilles — Home</title>
+  <meta name="description" content="Nico Trilles — BS Information Technology student, learning by building and documenting real-world IT projects.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Geist:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-<header class="site-header">
-  <div class="wrap">
-    <a class="logo" href="index.html">Nico Trilles</a>
-    <nav class="site-nav">
-      <a href="index.html" class="active">Home</a>
-      <a href="about.html">About</a>
-      <a href="projects.html">Projects</a>
-      <a href="labs.html">Labs</a>
-      <a href="resume.html">Resume</a>
-      <a href="contact.html">Contact</a>
-    </nav>
-  </div>
-</header>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="index.html">Nico Trilles</a>
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-nav">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="resume.html">Resume</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
 
-<main>
-  <div class="wrap">
+  <main>
+    <div class="wrap">
 
-    <section class="hero">
-      <p class="eyebrow">BS Information Technology Student</p>
-      <h1>Learning by Building</h1>
-      <p class="lede">Learning by building and documenting real-world IT projects.</p>
-    </section>
+      <section class="hero">
+        <p class="eyebrow">BS Information Technology Student</p>
+        <h1>Learning by Building</h1>
+        <p class="lede">Learning by building and documenting real-world IT projects.</p>
+      </section>
 
-    <section class="block">
-      <p class="section-label">Current Focus</p>
-      <ul class="focus-list">
-        <li><a href="projects.html">Cybersecurity Fundamentals</a></li>
-        <li><a href="labs.html">Linux Fundamentals</a></li>
-        <li><a href="projects.html">Back-end Development</a></li>
-        <li><a href="labs.html">Networking</a></li>
-        <li><a href="notes.html">Git</a></li>
-      </ul>
-    </section>
+      <section class="block">
+        <p class="section-label">Current Focus</p>
+        <ul class="focus-list">
+          <li><span>Cybersecurity Fundamentals</span></li>
+          <li><span>Linux Fundamentals</span></li>
+          <li><span>Back-end Development</span></li>
+          <li><span>Networking</span></li>
+          <li><span>Git</span></li>
+        </ul>
+      </section>
 
-    <section class="block">
-      <p class="section-label">Highlights</p>
-      <div class="highlights-grid">
-        <div class="highlight-card">
-          <p class="section-label">Recent Project</p>
-          <a href="projects.html">Student ID Request System</a>
+      <section class="block">
+        <p class="section-label">Highlights</p>
+        <div class="highlights-grid">
+          <a class="highlight-card" href="projects.html">
+            <span class="section-label">Recent Project</span>
+            <span class="highlight-title">Student ID Request System</span>
+          </a>
+          <a class="highlight-card" href="resume.html">
+            <span class="section-label">Background</span>
+            <span class="highlight-title">Resume &amp; Skills</span>
+          </a>
+          <a class="highlight-card" href="contact.html">
+            <span class="section-label">Connect</span>
+            <span class="highlight-title">Get in Touch</span>
+          </a>
         </div>
-        <div class="highlight-card">
-          <p class="section-label">Recent Lab</p>
-          <a href="labs.html">Windows Server 2025 Domain Controller</a>
-        </div>
-        <div class="highlight-card">
-          <p class="section-label">Recent Note</p>
-          <a href="notes.html">How DHCP Assigns IP Addresses</a>
-        </div>
-      </div>
-    </section>
+      </section>
 
-  </div>
-</main>
+    </div>
+  </main>
 
-<footer class="site-footer">
-  <div class="wrap">
-    <span>© 2026 Nico Trilles</span>
-    <span>Built with HTML &amp; CSS</span>
-  </div>
-</footer>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>© 2026 Nico Trilles</span>
+      <span>Built with HTML &amp; CSS</span>
+    </div>
+  </footer>
 
+  <script src="js/main.js" defer></script>
 </body>
 </html>

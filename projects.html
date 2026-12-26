@@ -1,73 +1,77 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Nico Trilles — Projects</title>
-<meta name="description" content="Things I have built — Nico Trilles' project work.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Geist:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nico Trilles — Projects</title>
+  <meta name="description" content="Things I have built — Nico Trilles' project work.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Geist:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-<header class="site-header">
-  <div class="wrap">
-    <a class="logo" href="index.html">Nico Trilles</a>
-    <nav class="site-nav">
-      <a href="index.html">Home</a>
-      <a href="about.html">About</a>
-      <a href="projects.html" class="active">Projects</a>
-      <a href="labs.html">Labs</a>
-      <a href="resume.html">Resume</a>
-      <a href="contact.html">Contact</a>
-    </nav>
-  </div>
-</header>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="index.html">Nico Trilles</a>
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-nav">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html" class="active">Projects</a>
+        <a href="resume.html">Resume</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
 
-<main>
-  <div class="wrap">
+  <main>
+    <div class="wrap">
 
-    <section class="page-header">
-      <p class="eyebrow">Projects</p>
-      <h1>Things I Have Built</h1>
-      <p class="lede">End-to-end builds college projects from the schema to the interface.</p>
-    </section>
+      <section class="page-header">
+        <p class="eyebrow">Projects</p>
+        <h1>Things I Have Built</h1>
+        <p class="lede">End-to-end college projects, from the schema to the interface.</p>
+      </section>
 
-    <section class="block">
-      <div class="card-list">
+      <section class="block">
+        <div class="card-list">
 
-        <div class="item-card">
-          <div class="item-card-top">
-            <h3>Student ID Request System</h3>
-            <span class="meta">2026</span>
-          </div>
-          <p>A web app that lets students submit ID requests online instead of queuing at the registrar's office. Handles form submission, request status tracking, and an admin view for processing and approving requests.</p>
-          <div class="tags">
-            <span class="tag">PHP</span>
-            <span class="tag">MySQL</span>
-            <span class="tag">HTML/CSS</span>
-            <span class="tag">JavaScript</span>
-          </div>
-          <div class="item-links">
-            <a href="#">View source</a>
-            <a href="#">Live demo</a>
-          </div>
+          <article class="item-card">
+            <div class="item-card-top">
+              <h2>Student ID Request System</h2>
+              <span class="meta">2026</span>
+            </div>
+            <p>A web app that lets students submit ID requests online instead of queuing at the registrar's office. Handles form submission, request status tracking, and an admin view for processing and approving requests.</p>
+            <div class="tags">
+              <span class="tag">PHP</span>
+              <span class="tag">MySQL</span>
+              <span class="tag">HTML/CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+            <div class="item-links">
+              <a href="https://github.com/nicotrilles" target="_blank" rel="noopener">View source</a>
+            </div>
+          </article>
+
         </div>
+      </section>
 
-      </div>
-    </section>
+    </div>
+  </main>
 
-  </div>
-</main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>© 2026 Nico Trilles</span>
+      <span>Built with HTML &amp; CSS</span>
+    </div>
+  </footer>
 
-<footer class="site-footer">
-  <div class="wrap">
-    <span>© 2026 Nico Trilles</span>
-    <span>Built with HTML &amp; CSS</span>
-  </div>
-</footer>
-
+  <script src="js/main.js" defer></script>
 </body>
 </html>

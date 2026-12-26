@@ -1,117 +1,121 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Nico Trilles — Resume</title>
-<meta name="description" content="Resume — education, skills, certifications, and experience.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Geist:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nico Trilles — Resume</title>
+  <meta name="description" content="Resume — education, skills, certifications, and experience.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Geist:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-<header class="site-header">
-  <div class="wrap">
-    <a class="logo" href="index.html">Nico Trilles</a>
-    <nav class="site-nav">
-      <a href="index.html">Home</a>
-      <a href="about.html">About</a>
-      <a href="projects.html">Projects</a>
-      <a href="labs.html">Labs</a>
-      <a href="resume.html" class="active">Resume</a>
-      <a href="contact.html">Contact</a>
-    </nav>
-  </div>
-</header>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="index.html">Nico Trilles</a>
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-nav">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="resume.html" class="active">Resume</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
 
-<main>
-  <div class="wrap">
+  <main>
+    <div class="wrap">
 
-    <section class="page-header">
-      <p class="eyebrow">Resume</p>
-      <div class="resume-toolbar">
-        <h1 style="margin-bottom:0;">Resume</h1>
-        <a class="btn" href="#" download>Download PDF</a>
-      </div>
-    </section>
+      <section class="page-header">
+        <p class="eyebrow">Resume</p>
+        <div class="resume-toolbar">
+          <h1>Resume</h1>
+          <a class="btn" href="#" aria-label="Download resume PDF (add your PDF file to enable)">Download PDF</a>
+        </div>
+      </section>
 
-    <section class="block">
-      <div class="resume-grid">
+      <section class="block">
+        <div class="resume-grid">
 
-        <div class="resume-row">
-          <span class="label">Education</span>
-          <div>
-            <div class="resume-entry">
-              <div class="entry-title">BS Information Technology</div>
-              <div class="entry-sub">Some University — 2023 – Present</div>
-              <p>Coursework spans networking, systems administration, database management, and web development.</p>
+          <div class="resume-row">
+            <span class="label">Education</span>
+            <div>
+              <div class="resume-entry">
+                <div class="entry-title">BS Information Technology</div>
+                <div class="entry-sub">Some University — 2023 – Present</div>
+                <p>Coursework spans networking, systems administration, database management, and web development.</p>
+              </div>
             </div>
           </div>
-        </div>
 
-        <div class="resume-row">
-          <span class="label">Skills</span>
-          <div class="skills-grid">
-            <span class="tag">Linux</span>
-            <span class="tag">Windows Server</span>
-            <span class="tag">Networking</span>
-            <span class="tag">DHCP / DNS</span>
-            <span class="tag">Active Directory</span>
-            <span class="tag">Nginx</span>
-            <span class="tag">PHP</span>
-            <span class="tag">MySQL</span>
-            <span class="tag">Git</span>
-            <span class="tag">JavaScript</span>
-          </div>
-        </div>
-
-        <div class="resume-row">
-          <span class="label">Certifications</span>
-          <div>
-            <div class="resume-entry">
-              <div class="entry-title"><del>CompTIA Network+ (In Progress)</del></div>
-              <div class="entry-sub">Expected 2026</del></div>
-            </div>
-            <div class="resume-entry">
-              <div class="entry-title"><del> Introduction to Cybersecurity</del></div>
-              <div class="entry-sub"><del>Cisco Networking Academy — 2025</del></div>
+          <div class="resume-row">
+            <span class="label">Skills</span>
+            <div class="skills-grid">
+              <span class="tag">Linux</span>
+              <span class="tag">Windows Server</span>
+              <span class="tag">Networking</span>
+              <span class="tag">DHCP / DNS</span>
+              <span class="tag">Active Directory</span>
+              <span class="tag">Nginx</span>
+              <span class="tag">PHP</span>
+              <span class="tag">MySQL</span>
+              <span class="tag">Git</span>
+              <span class="tag">JavaScript</span>
             </div>
           </div>
-        </div>
 
-        <div class="resume-row">
-          <span class="label">Experience</span>
-          <div>
-            <div class="resume-entry">
-              <div class="entry-title"><del> IT Support Intern — Campus Help Desk</del></div>
-              <div class="entry-sub"><del>2025 – Present</del></div>
-              <p>Troubleshoot hardware, software, and network connectivity issues for students and staff; maintain the asset inventory.</p>
+          <div class="resume-row">
+            <span class="label">Certifications</span>
+            <div>
+              <div class="resume-entry">
+                <div class="entry-title"><del>CompTIA Network+ (In Progress)</del></div>
+                <div class="entry-sub"><del>Expected 2026</del></div>
+              </div>
+              <div class="resume-entry">
+                <div class="entry-title"><del>Introduction to Cybersecurity</del></div>
+                <div class="entry-sub"><del>Cisco Networking Academy — 2025</del></div>
+              </div>
             </div>
           </div>
-        </div>
 
-        <div class="resume-row">
-          <span class="label">GitHub</span>
-          <div>
-            <a class="entry-title" style="color: var(--accent); display:inline-block;" href="https://github.com" target="_blank" rel="noopener">github.com/nicotrilles</a>
+          <div class="resume-row">
+            <span class="label">Experience</span>
+            <div>
+              <div class="resume-entry">
+                <div class="entry-title"><del>IT Support Intern — Campus Help Desk</del></div>
+                <div class="entry-sub"><del>2025 – Present</del></div>
+                <p><del>Troubleshoot hardware, software, and network connectivity issues for students and staff; maintain the asset inventory.</del></p>
+              </div>
+            </div>
           </div>
+
+          <div class="resume-row">
+            <span class="label">GitHub</span>
+            <div>
+              <a class="entry-link" href="https://github.com/nicotrilles" target="_blank" rel="noopener">github.com/nicotrilles</a>
+            </div>
+          </div>
+
         </div>
+      </section>
 
-      </div>
-    </section>
+    </div>
+  </main>
 
-  </div>
-</main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>© 2026 Nico Trilles</span>
+      <span>Built with HTML &amp; CSS</span>
+    </div>
+  </footer>
 
-<footer class="site-footer">
-  <div class="wrap">
-    <span>© 2026 Nico Trilles</span>
-    <span>Built with HTML &amp; CSS</span>
-  </div>
-</footer>
-
+  <script src="js/main.js" defer></script>
 </body>
 </html>
-
