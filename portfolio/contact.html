@@ -9,16 +9,16 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Geist:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/contact-form.css">
   <link rel="icon" type="image/svg+xml" href="../assets/code-svgrepo-com.svg">
-
 </head>
 <body>
 
   <header class="site-header">
     <div class="wrap header-inner">
-          <a class="logo" href="index.html">
-      <img src="/assets/code-svgrepo-com.svg" alt="" class="logo-icon">
-    </a>
+      <a class="logo" href="index.html">
+        <img src="/assets/code-svgrepo-com.svg" alt="" class="logo-icon">
+      </a>
       <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-nav">
         <span class="bar"></span>
         <span class="bar"></span>
@@ -36,34 +36,58 @@
 
   <main>
     <div class="wrap">
-
       <section class="page-header">
         <p class="eyebrow">Contact</p>
         <h1>Get in Touch</h1>
-        <p class="lede">Happy to talk about projects, internships, or anything IT.</p>
+        <p class="lede">Have a question or want to discuss a project? Send me a message.</p>
+      </section>
+
+      <section class="block contact-layout">
+        <form class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="51cbbb93-9989-49a9-8fac-f359b41559ad">
+          <input type="hidden" name="subject" value="New message from your portfolio website">
+          <input type="hidden" name="from_name" value="Nico Trilles Portfolio">
+
+          <!-- Honeypot spam protection. Keep this field hidden. -->
+          <input type="checkbox" name="botcheck" class="contact-honeypot" tabindex="-1" autocomplete="off">
+
+          <div class="form-field">
+            <label for="contact-name">Your name</label>
+            <input id="contact-name" name="name" type="text" autocomplete="name" placeholder="Complete name" maxlength="100" required>
+          </div>
+
+          <div class="form-field">
+            <label for="contact-email">Your email</label>
+            <input id="contact-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" maxlength="254" required>
+          </div>
+
+          <div class="form-field">
+            <label for="contact-subject">Subject</label>
+            <input id="contact-subject" name="message_subject" type="text" placeholder="What would you like to discuss?" maxlength="150" required>
+          </div>
+
+          <div class="form-field">
+            <label for="contact-message">Message</label>
+            <textarea id="contact-message" name="message" rows="7" placeholder="Write your message here..." maxlength="5000" required></textarea>
+          </div>
+
+          <button class="contact-submit" type="submit">Send message</button>
+          <p class="contact-note">Your email address will be used only so I can reply to your message.</p>
+        </form>
       </section>
 
       <section class="block">
         <div class="contact-list">
-
-          <div class="contact-row">
-            <span class="label">Email</span>
-            <a class="value" href="mailto:nico.trilles@example.com">nico.trilles@example.com</a>
-          </div>
-
           <div class="contact-row">
             <span class="label">GitHub</span>
             <a class="value" href="https://github.com/nicotrilles" target="_blank" rel="noopener">github.com/nicotrilles</a>
           </div>
-
           <div class="contact-row">
             <span class="label">LinkedIn</span>
             <a class="value" href="https://www.linkedin.com/in/nicotrilles" target="_blank" rel="noopener">linkedin.com/in/nicotrilles</a>
           </div>
-
         </div>
       </section>
-
     </div>
   </main>
 
