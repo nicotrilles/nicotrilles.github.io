@@ -88,6 +88,21 @@ button:focus-visible {
   gap: 16px;
 }
 
+/*logo*/
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px; /* Space between the icon and DEV */
+  text-decoration: none;
+}
+
+.logo-icon {
+  width: 24px;  /* Shrinks the icon width */
+  height: 24px; /* Shrinks the icon height */
+  object-fit: contain;
+}
+/**/
+
 .logo {
   font-family: var(--font-serif);
   font-size: 1.25rem;

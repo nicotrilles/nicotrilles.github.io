@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Nico Trilles — Contact</title>
-  <meta name="description" content="Get in touch with Nico Trilles.">
+  <title>Nico Trilles — Projects</title>
+  <meta name="description" content="Things I have built — Nico Trilles' project work.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Geist:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -14,7 +14,9 @@
 
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="logo" href="index.html">Nico Trilles</a>
+          <a class="logo" href="index.html">
+      <img src="/assets/code-svgrepo-com.svg" alt="" class="logo-icon">
+    </a>
       <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-nav">
         <span class="bar"></span>
         <span class="bar"></span>
@@ -23,9 +25,9 @@
       <nav class="site-nav" id="site-nav" aria-label="Main navigation">
         <a href="index.html">Home</a>
         <a href="about.html">About</a>
-        <a href="projects.html">Projects</a>
+        <a href="projects.html" class="active">Projects</a>
         <a href="resume.html">Resume</a>
-        <a href="contact.html" class="active">Contact</a>
+        <a href="contact.html">Contact</a>
       </nav>
     </div>
   </header>
@@ -34,28 +36,30 @@
     <div class="wrap">
 
       <section class="page-header">
-        <p class="eyebrow">Contact</p>
-        <h1>Get in Touch</h1>
-        <p class="lede">Happy to talk about projects, internships, or anything IT.</p>
+        <p class="eyebrow">Projects</p>
+        <h1>Things I Have Built</h1>
+        <p class="lede">End-to-end college projects, from the schema to the interface.</p>
       </section>
 
       <section class="block">
-        <div class="contact-list">
+        <div class="card-list">
 
-          <div class="contact-row">
-            <span class="label">Email</span>
-            <a class="value" href="mailto:nico.trilles@example.com">nico.trilles@example.com</a>
-          </div>
-
-          <div class="contact-row">
-            <span class="label">GitHub</span>
-            <a class="value" href="https://github.com/nicotrilles" target="_blank" rel="noopener">github.com/nicotrilles</a>
-          </div>
-
-          <div class="contact-row">
-            <span class="label">LinkedIn</span>
-            <a class="value" href="https://www.linkedin.com/in/nicotrilles" target="_blank" rel="noopener">linkedin.com/in/nicotrilles</a>
-          </div>
+          <article class="item-card">
+            <div class="item-card-top">
+              <h2>Student ID Request System</h2>
+              <span class="meta">2026</span>
+            </div>
+            <p>A web app that lets students submit ID requests online instead of queuing at the registrar's office. Handles form submission, request status tracking, and an admin view for processing and approving requests.</p>
+            <div class="tags">
+              <span class="tag">PHP</span>
+              <span class="tag">MySQL</span>
+              <span class="tag">HTML/CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+            <div class="item-links">
+              <a href="https://github.com/nicotrilles" target="_blank" rel="noopener">View source</a>
+            </div>
+          </article>
 
         </div>
       </section>

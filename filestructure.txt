@@ -1,0 +1,16 @@
+portfolio/
+├── index.html          # middle content only
+├── about.html          # middle content only
+├── projects.html       # middle content only
+├── resume.html         # middle content only
+├── contact.html        # middle content only
+├── partials/
+│   ├── header.html     # shared header + mobile navigation
+│   └── footer.html     # shared footer
+├── css/
+│   └── style.css
+├── js/
+│   └── main.js         # injects header/footer, highlights active link, mobile menu
+└── functions/
+    └── api/
+        └── contact.js  # optional until you deploy to Cloudflare Pages
